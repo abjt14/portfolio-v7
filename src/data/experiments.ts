@@ -1,6 +1,7 @@
 export type ExperimentSlug =
   | "cosmic-glow"
   | "chain-picker"
+  | "delightful-transaction-states"
   | "building-glass-for-the-web"
   | "glass-video-player"
   | "glass-qr-code"
@@ -100,6 +101,26 @@ export const experiments = [
     date: "2026-09-07",
     mdx: false,
     technologies: ["React.js", "Framer Motion", "CSS"],
+    attributes: null,
+    theme: "dark",
+  },
+  {
+    slug: "delightful-transaction-states",
+    name: "Delightful Transaction States",
+    type: "preview",
+    href: null,
+    preview: {
+      base: {
+        type: "video",
+        width: 1920,
+        height: 1080,
+        placeholder:
+          "data:image/webp;base64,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",
+      },
+    },
+    date: "2026-08-01",
+    mdx: false,
+    technologies: ["React.js", "CSS", "Canvas API"],
     attributes: null,
     theme: "dark",
   },
